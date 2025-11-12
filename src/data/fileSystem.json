@@ -1,0 +1,35 @@
+[
+    {
+      "type": "folder",
+      "name": "Documents",
+      "children": [
+        {
+          "type": "file",
+          "name": "resume.txt",
+          "content": "This is your resume file."
+        },
+        {
+          "type": "folder",
+          "name": "Projects",
+          "children": [
+            {
+              "type": "file",
+              "name": "projectA.txt",
+              "content": "Project A details here."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "folder",
+      "name": "Pictures",
+      "children": [
+        {
+          "type": "file",
+          "name": "photo1.jpg",
+          "content": "Image placeholder"
+        }
+      ]
+    }
+  ]
